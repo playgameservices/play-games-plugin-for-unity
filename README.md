@@ -28,7 +28,7 @@ following features of the Google Play Games API:<br/>
 * cloud save read/write
 * show built-in achievement/leaderboards UI
 * events
-* [nearby connections](NEARBY.md)
+* nearby connections (deprecated)
 
 __NOTICE__: This version of the plugin no longer supports iOS.  Google Play games services for iOS is deprecated,
 and is not likely to function as expected. Do not use Google Play games
